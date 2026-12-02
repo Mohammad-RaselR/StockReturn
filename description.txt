@@ -1,0 +1,5 @@
+Short Description:
+Offline supplier return, refund, replacement, purchase & stock manager.
+
+Full Description:
+StockReturn is a completely offline supplier return, claim, purchase, and inventory management app designed for retail shops, wholesalers, pharmacies, grocery stores, and hardware businesses. It helps you manage suppliers and products, record cash or credit purchases, and create purchase-linked returns for damaged, expired, or defective goods with automatic eligible quantity and stock validation. You can easily track pending supplier claims, record partial or full refunds (Cash, bKash, Nagad, Rocket, Bank Transfer, and Cheque), monitor product replacements and credit adjustments, and review chronological supplier ledgers. With English and বাংলা language support, Bangladeshi Taka (৳) formatting, movement-based stock history, date-filtered PDF reports, and local backup and restore, all your shop records stay safe directly on your device without needing an internet connection.
